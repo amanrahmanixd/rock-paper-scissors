@@ -36,12 +36,12 @@ function playRound(humanSelection, computerSelection ) {
   else if (humanSelection.toLowerCase() === 'paper' && computerSelection.toLowerCase() === 'scissors')
   {
     computerScore++;
-    console.log(' you lose! paper beats scissors');
+    console.log(' you lose! scissors beats paper');
   }
   else if (humanSelection.toLowerCase() === 'scissors' && computerSelection.toLowerCase() === 'rock')
   {
     computerScore++;
-    console.log(' you lose! scissors beats rock');
+    console.log(' you lose! rock beats scissors');
   }
   else if (humanSelection.toLowerCase() === 'paper' && computerSelection.toLowerCase() === 'rock')
   {
@@ -55,13 +55,13 @@ function playRound(humanSelection, computerSelection ) {
   }
 }
 
-function playRound()
+function playGame()
 {
   for (let i = 0; i < 5; i++)
   {
     const humanChoice = getHumanChoice();
     const computerChoice = getComputerChoice();
-    playRound(humanChoice, computerChoice);
+    playRound(humanChoice, computerChoice); 
   }
   if (humanScore > computerScore )
     {
@@ -77,5 +77,5 @@ function playRound()
     console.log('tie')
   }
 }
-playRound();
+playGame();
 
